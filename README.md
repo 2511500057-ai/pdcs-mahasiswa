@@ -1,1 +1,1 @@
-# pdcs-mahasiswa
+Penjelasan code http 409: Karena nim yang mau ditambahkan sudah ada atau duplikat, sehinngga muncul code http 409 dan nim merupakan unique key.
